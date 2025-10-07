@@ -1,0 +1,17 @@
+:root{--accent:#1976d2;--danger:#e53935}
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:24px;background:#fff;color:#111}
+.container{max-width:900px;margin:0 auto;padding:16px}
+.header{display:flex;align-items:center;justify-content:space-between}
+h1{margin:0 0 12px 0}
+.form{display:flex;gap:8px;margin-bottom:16px}
+.form input[type=text]{flex:1;padding:8px;border:1px solid #ddd;border-radius:6px}
+.btn{padding:8px 12px;border-radius:6px;border:0;cursor:pointer}
+.btn-primary{background:var(--accent);color:white}
+.item{display:flex;gap:12px;align-items:center;padding:12px 8px;border-bottom:1px solid #f0f0f0}
+.item .content{flex:1}
+.item .title{font-weight:600}
+.item .desc{font-size:0.9rem;color:#555}
+.small{font-size:0.9rem;color:#666}
+.actions button{margin-left:6px}
+.input-edit{padding:6px;border-radius:6px;border:1px solid #ccc}
